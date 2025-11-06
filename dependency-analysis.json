@@ -1,0 +1,159 @@
+npm warn Unknown env config "python". This will stop working in the next major version of npm.
+{
+  "version": "0.1.0",
+  "name": "nexjstutorial",
+  "problems": [
+    "extraneous: @emnapi/core@1.5.0 /home/engine/project/node_modules/@emnapi/core",
+    "extraneous: @emnapi/runtime@1.5.0 /home/engine/project/node_modules/@emnapi/runtime",
+    "extraneous: @emnapi/wasi-threads@1.1.0 /home/engine/project/node_modules/@emnapi/wasi-threads",
+    "extraneous: @napi-rs/wasm-runtime@0.2.12 /home/engine/project/node_modules/@napi-rs/wasm-runtime",
+    "extraneous: @tybys/wasm-util@0.10.1 /home/engine/project/node_modules/@tybys/wasm-util"
+  ],
+  "dependencies": {
+    "@clerk/nextjs": {
+      "version": "6.33.2",
+      "resolved": "https://registry.npmjs.org/@clerk/nextjs/-/nextjs-6.33.2.tgz",
+      "overridden": false
+    },
+    "@clerk/themes": {
+      "version": "2.4.25",
+      "resolved": "https://registry.npmjs.org/@clerk/themes/-/themes-2.4.25.tgz",
+      "overridden": false
+    },
+    "@emnapi/core": {
+      "version": "1.5.0",
+      "resolved": "https://registry.npmjs.org/@emnapi/core/-/core-1.5.0.tgz",
+      "overridden": false,
+      "extraneous": true,
+      "problems": [
+        "extraneous: @emnapi/core@1.5.0 /home/engine/project/node_modules/@emnapi/core"
+      ]
+    },
+    "@emnapi/runtime": {
+      "version": "1.5.0",
+      "resolved": "https://registry.npmjs.org/@emnapi/runtime/-/runtime-1.5.0.tgz",
+      "overridden": false,
+      "extraneous": true,
+      "problems": [
+        "extraneous: @emnapi/runtime@1.5.0 /home/engine/project/node_modules/@emnapi/runtime"
+      ]
+    },
+    "@emnapi/wasi-threads": {
+      "version": "1.1.0",
+      "resolved": "https://registry.npmjs.org/@emnapi/wasi-threads/-/wasi-threads-1.1.0.tgz",
+      "overridden": false,
+      "extraneous": true,
+      "problems": [
+        "extraneous: @emnapi/wasi-threads@1.1.0 /home/engine/project/node_modules/@emnapi/wasi-threads"
+      ]
+    },
+    "@eslint/eslintrc": {
+      "version": "3.3.1",
+      "resolved": "https://registry.npmjs.org/@eslint/eslintrc/-/eslintrc-3.3.1.tgz",
+      "overridden": false
+    },
+    "@napi-rs/wasm-runtime": {
+      "version": "0.2.12",
+      "resolved": "https://registry.npmjs.org/@napi-rs/wasm-runtime/-/wasm-runtime-0.2.12.tgz",
+      "overridden": false,
+      "extraneous": true,
+      "problems": [
+        "extraneous: @napi-rs/wasm-runtime@0.2.12 /home/engine/project/node_modules/@napi-rs/wasm-runtime"
+      ]
+    },
+    "@prisma/client": {
+      "version": "6.16.3",
+      "resolved": "https://registry.npmjs.org/@prisma/client/-/client-6.16.3.tgz",
+      "overridden": false
+    },
+    "@tailwindcss/postcss": {
+      "version": "4.1.14",
+      "resolved": "https://registry.npmjs.org/@tailwindcss/postcss/-/postcss-4.1.14.tgz",
+      "overridden": false
+    },
+    "@tybys/wasm-util": {
+      "version": "0.10.1",
+      "resolved": "https://registry.npmjs.org/@tybys/wasm-util/-/wasm-util-0.10.1.tgz",
+      "overridden": false,
+      "extraneous": true,
+      "problems": [
+        "extraneous: @tybys/wasm-util@0.10.1 /home/engine/project/node_modules/@tybys/wasm-util"
+      ]
+    },
+    "@types/node": {
+      "version": "20.19.19",
+      "resolved": "https://registry.npmjs.org/@types/node/-/node-20.19.19.tgz",
+      "overridden": false
+    },
+    "@types/react-dom": {
+      "version": "19.2.0",
+      "resolved": "https://registry.npmjs.org/@types/react-dom/-/react-dom-19.2.0.tgz",
+      "overridden": false
+    },
+    "@types/react": {
+      "version": "19.2.0",
+      "resolved": "https://registry.npmjs.org/@types/react/-/react-19.2.0.tgz",
+      "overridden": false
+    },
+    "chart.js": {
+      "version": "4.5.0",
+      "resolved": "https://registry.npmjs.org/chart.js/-/chart.js-4.5.0.tgz",
+      "overridden": false
+    },
+    "eslint-config-next": {
+      "version": "15.5.4",
+      "resolved": "https://registry.npmjs.org/eslint-config-next/-/eslint-config-next-15.5.4.tgz",
+      "overridden": false
+    },
+    "eslint": {
+      "version": "9.37.0",
+      "resolved": "https://registry.npmjs.org/eslint/-/eslint-9.37.0.tgz",
+      "overridden": false
+    },
+    "next": {
+      "version": "15.5.4",
+      "resolved": "https://registry.npmjs.org/next/-/next-15.5.4.tgz",
+      "overridden": false
+    },
+    "openai": {
+      "version": "6.3.0",
+      "resolved": "https://registry.npmjs.org/openai/-/openai-6.3.0.tgz",
+      "overridden": false
+    },
+    "prisma": {
+      "version": "6.16.3",
+      "resolved": "https://registry.npmjs.org/prisma/-/prisma-6.16.3.tgz",
+      "overridden": false
+    },
+    "react-chartjs-2": {
+      "version": "5.3.0",
+      "resolved": "https://registry.npmjs.org/react-chartjs-2/-/react-chartjs-2-5.3.0.tgz",
+      "overridden": false
+    },
+    "react-dom": {
+      "version": "19.1.0",
+      "resolved": "https://registry.npmjs.org/react-dom/-/react-dom-19.1.0.tgz",
+      "overridden": false
+    },
+    "react": {
+      "version": "19.1.0",
+      "resolved": "https://registry.npmjs.org/react/-/react-19.1.0.tgz",
+      "overridden": false
+    },
+    "tailwindcss": {
+      "version": "4.1.14",
+      "resolved": "https://registry.npmjs.org/tailwindcss/-/tailwindcss-4.1.14.tgz",
+      "overridden": false
+    },
+    "typescript": {
+      "version": "5.9.3",
+      "resolved": "https://registry.npmjs.org/typescript/-/typescript-5.9.3.tgz",
+      "overridden": false
+    },
+    "zod": {
+      "version": "3.25.76",
+      "resolved": "https://registry.npmjs.org/zod/-/zod-3.25.76.tgz",
+      "overridden": false
+    }
+  }
+}

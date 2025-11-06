@@ -6,7 +6,11 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "perf:audit": "node scripts/performance-audit.js",
+    "perf:bundle": "ANALYZE=true npm run build",
+    "perf:db:analyze": "npx prisma db pull && npx prisma generate",
+    "perf:monitor": "node -r ./lib/performance.js scripts/start-monitoring.js"
   },
   "dependencies": {
     "@clerk/nextjs": "^6.33.2",
